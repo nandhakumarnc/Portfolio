@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nandha Kumar S — 2nd Year IT Student @ LICET | Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Nandha Kumar S — 2nd Year B.Tech Information Technology student at LICET (Loyola-ICAM College of Engineering & Technology), Chennai. Developer skilled in Java, DSA, DBMS, C/C++, and Web Technologies.">
+  
+  <!-- Open Graph / Meta -->
+  <meta property="og:title" content="Nandha Kumar S — Developer Portfolio">
+  <meta property="og:description" content="2nd Year IT Student at LICET. Skilled in Web Dev, Java, DSA, DBMS, and Software Engineering.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts: Montserrat (Headers) & DM Sans (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fira+Code:wght@400;500;600&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Remix Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Film Grain Overlay -->
+  <div class="grain"></div>
+
+  <!-- Custom Magnetic Cursor -->
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- Top Scroll Reading Progress Bar -->
+  <div class="scroll-progress">
+    <div class="scroll-progress-fill"></div>
+  </div>
+
+  <!-- ==========================================================================
+     NAVIGATION (Integrated with navbar bg.jpg)
+     ========================================================================== -->
+  <nav class="site-nav" id="site-nav">
+    <div class="container nav-container">
+      <a class="nav-logo" href="#home">
+        <span>NK //</span> NANDHA KUMAR
+      </a>
+      
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="active">/home</a></li>
+        <li><a href="#about">/about</a></li>
+        <li><a href="#skills">/skills</a></li>
+        <li><a href="#projects">/work</a></li>
+        <li><a href="#education">/education</a></li>
+        <li><a href="#contact">/contact</a></li>
+        <li><a class="nav-cta" href="#contact">Let's talk →</a></li>
+      </ul>
+
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ==========================================================================
+     HERO SECTION (Integrated with hacker bg.jpg and profile pic.jpeg)
+     ========================================================================== -->
+  <section class="hero-section" id="home">
+    <div class="hero-glow"></div>
+    
+    <div class="container">
+      <div class="hero-grid">
+        <!-- Hero Left Column: Text Info -->
+        <div class="hero-content">
+          <div class="hero-badge-wrap">
+            <div class="status-badge">
+              <i class="pulse-dot"></i>
+              <span>Available for Internships & Projects</span>
+            </div>
+            <div class="location-badge">
+              <i class="ri-map-pin-line"></i> Chennai · LICET IT Dept · 2nd Year
+            </div>
+          </div>
+
+          <span class="hero-kicker">Software Engineer & Web Developer</span>
+          <h1 class="hero-title">Nandha Kumar S<span>.</span></h1>
+          
+          <h2 class="hero-subtitle">
+            B.Tech IT Student <span class="highlight">@ LICET</span> · Web Developer · DSA Enthusiast
+          </h2>
+
+          <p class="hero-blurb">
+            2nd-Year Information Technology undergraduate at <b>Loyola-ICAM College of Engineering & Technology (LICET)</b>, Chennai. Driven by a passion for building clean web interfaces, solving computational problems using Data Structures & Algorithms, and understanding core Computer Science fundamentals.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://github.com/nandhakumarnc" target="_blank" rel="noopener">
+              <i class="ri-github-fill btn-icon"></i> GitHub Profile
+            </a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/nandha-kumar-s-0a500737a/" target="_blank" rel="noopener">
+              <i class="ri-linkedin-box-fill btn-icon"></i> LinkedIn Profile
+            </a>
+            <a class="btn btn-ghost" href="#projects">
+              /view work →
+            </a>
+          </div>
+
+          <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>scroll down</span>
+          </div>
+        </div>
+
+        <!-- Hero Right Column: Profile Picture Frame -->
+        <div class="hero-profile-wrap">
+          <div class="hero-profile-frame">
+            <img src="profile%20pic.jpeg" alt="Nandha Kumar S" class="hero-profile-img">
+            <div class="profile-tag-overlay">
+              <div>
+                <div class="profile-tag-name">Nandha Kumar S</div>
+                <div class="profile-tag-role">LICET IT Dept · 2nd Yr</div>
+              </div>
+              <i class="ri-verified-badge-fill" style="color:var(--acc); font-size:1.2rem;"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+     INFINITE MARQUEE TICKER (Kurosawa Signal Yellow Divider)
+     ========================================================================== -->
+  <div class="marquee-container" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-item">DATA STRUCTURES & ALGORITHMS <span class="marquee-divider">//</span></div>
+      <div class="marquee-item">JAVA DEVELOPMENT <span class="marquee-divider">//</span></div>
+      <div class="marquee-item">FULL STACK WEB DEV <span class="marquee-divider">//</span></div>
+      <div class="marquee-item">DBMS & SQL <span class="marquee-divider">//</span></div>
+      <div class="marquee-item">OBJECT-ORIENTED PROGRAMMING <span class="marquee-divider">//</span></div>
+      <div class="marquee-item">LICET IT DEPT <span class="marquee-divider">//</span></div>
+      <div class="marquee-item">C / C++ PROGRAMMING <span class="marquee-divider">//</span></div>
+      <div class="marquee-item">PYTHON SCRIPTING <span class="marquee-divider">//</span></div>
+      <div class="marquee-item">GIT & GITHUB <span class="marquee-divider">//</span></div>
+
+      <!-- Duplicate loop for seamless continuous scrolling -->
+      <div class="marquee-item">DATA STRUCTURES & ALGORITHMS <span class="marquee-divider">//</span></div>
+      <div class="marquee-item">JAVA DEVELOPMENT <span class="marquee-divider">//</span></div>
+      <div class="marquee-item">FULL STACK WEB DEV <span class="marquee-divider">//</span></div>
+      <div class="marquee-item">DBMS & SQL <span class="marquee-divider">//</span></div>
+      <div class="marquee-item">OBJECT-ORIENTED PROGRAMMING <span class="marquee-divider">//</span></div>
+      <div class="marquee-item">LICET IT DEPT <span class="marquee-divider">//</span></div>
+      <div class="marquee-item">C / C++ PROGRAMMING <span class="marquee-divider">//</span></div>
+      <div class="marquee-item">PYTHON SCRIPTING <span class="marquee-divider">//</span></div>
+      <div class="marquee-item">GIT & GITHUB <span class="marquee-divider">//</span></div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+     ABOUT ME SECTION
+     ========================================================================== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">/01. ABOUT ME</span>
+        <h2 class="section-title">Architecting Software & Solving CS Challenges</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I am currently in my <b>2nd year of B.Tech Information Technology</b> at <b>LICET (Loyola-ICAM College of Engineering & Technology, Nungambakkam, Chennai)</b>. My academic journey revolves around laying a resilient foundation in Computer Science principles, algorithmic problem solving, and modern web application development.
+          </p>
+          <p>
+            As a student technologist, I enjoy transforming theoretical concepts into practical software applications — whether it's optimizing search algorithms in C++/Java, designing normalized SQL databases for academic systems, or crafting responsive, visually engaging web interfaces using standard HTML, CSS, and modern JavaScript.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-box">
+              <span class="num">02</span>
+              <span class="label">Year Undergraduate IT @ LICET</span>
+            </div>
+            <div class="highlight-box">
+              <span class="num">10+</span>
+              <span class="label">Academic & Personal Projects</span>
+            </div>
+            <div class="highlight-box">
+              <span class="num">08+</span>
+              <span class="label">Core CS & IT Tech Competencies</span>
+            </div>
+            <div class="highlight-box">
+              <span class="num">100%</span>
+              <span class="label">Dedication to Quality & Learning</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-card">
+          <h3 class="card-title">Quick Profile Specs</h3>
+          <ul class="info-list">
+            <li class="info-item">
+              <span class="info-label">Name:</span>
+              <span class="info-val">Nandha Kumar S</span>
+            </li>
+            <li class="info-item">
+              <span class="info-label">Institution:</span>
+              <span class="info-val">LICET, Chennai</span>
+            </li>
+            <li class="info-item">
+              <span class="info-label">Degree:</span>
+              <span class="info-val">B.Tech Info Tech (2nd Yr)</span>
+            </li>
+            <li class="info-item">
+              <span class="info-label">Core Focus:</span>
+              <span class="info-val">Web Dev & DSA</span>
+            </li>
+            <li class="info-item">
+              <span class="info-label">GitHub:</span>
+              <span class="info-val"><a href="https://github.com/nandhakumarnc" target="_blank" style="color:var(--acc);">@nandhakumarnc</a></span>
+            </li>
+            <li class="info-item">
+              <span class="info-label">LinkedIn:</span>
+              <span class="info-val"><a href="https://www.linkedin.com/in/nandha-kumar-s-0a500737a/" target="_blank" style="color:var(--acc);">Nandha Kumar S</a></span>
+            </li>
+            <li class="info-item">
+              <span class="info-label">Status:</span>
+              <span class="info-val" style="color:var(--ok);">Open for Opportunities</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+     SKILLS & KNOWLEDGE MATRIX
+     ========================================================================== -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">/02. SKILLS & KNOWLEDGE</span>
+        <h2 class="section-title">2nd-Year IT Skill Matrix</h2>
+      </div>
+
+      <!-- Filter Controls -->
+      <div class="skills-filter">
+        <button class="filter-btn active" data-filter="all">All Skills</button>
+        <button class="filter-btn" data-filter="languages">Languages</button>
+        <button class="filter-btn" data-filter="core-cs">Core CS & Concepts</button>
+        <button class="filter-btn" data-filter="web-tech">Web Tech</button>
+        <button class="filter-btn" data-filter="tools">Tools & Environment</button>
+      </div>
+
+      <!-- Skill Grid Cards -->
+      <div class="skills-grid">
+        <!-- Java -->
+        <div class="skill-card" data-category="languages">
+          <div class="skill-header">
+            <div class="skill-icon"><i class="ri-java-line"></i></div>
+            <span class="skill-level">Intermediate</span>
+          </div>
+          <h3 class="skill-name">Java Programming</h3>
+          <p class="skill-desc">Strong grasp of OOPs principles, Collections Framework, Exception Handling, and File I/O.</p>
+          <div class="skill-bar-bg">
+            <div class="skill-bar-fill" data-level="85%"></div>
+          </div>
+        </div>
+
+        <!-- DSA -->
+        <div class="skill-card" data-category="core-cs">
+          <div class="skill-header">
+            <div class="skill-icon"><i class="ri-node-tree"></i></div>
+            <span class="skill-level">Intermediate</span>
+          </div>
+          <h3 class="skill-name">Data Structures & Algorithms</h3>
+          <p class="skill-desc">Arrays, Linked Lists, Stacks, Queues, Trees, Searching, Sorting, and Time Complexity Analysis.</p>
+          <div class="skill-bar-bg">
+            <div class="skill-bar-fill" data-level="82%"></div>
+          </div>
+        </div>
+
+        <!-- C / C++ -->
+        <div class="skill-card" data-category="languages">
+          <div class="skill-header">
+            <div class="skill-icon"><i class="ri-code-s-slash-line"></i></div>
+            <span class="skill-level">Proficient</span>
+          </div>
+          <h3 class="skill-name">C / C++</h3>
+          <p class="skill-desc">Pointers, dynamic memory allocation, structural logic, and foundational programming constructs.</p>
+          <div class="skill-bar-bg">
+            <div class="skill-bar-fill" data-level="85%"></div>
+          </div>
+        </div>
+
+        <!-- DBMS & SQL -->
+        <div class="skill-card" data-category="core-cs">
+          <div class="skill-header">
+            <div class="skill-icon"><i class="ri-database-2-line"></i></div>
+            <span class="skill-level">Intermediate</span>
+          </div>
+          <h3 class="skill-name">DBMS & SQL</h3>
+          <p class="skill-desc">Relational Database Design, SQL queries, DDL/DML, Joins, Normalization, and MySQL.</p>
+          <div class="skill-bar-bg">
+            <div class="skill-bar-fill" data-level="80%"></div>
+          </div>
+        </div>
+
+        <!-- HTML5 & CSS3 -->
+        <div class="skill-card" data-category="web-tech">
+          <div class="skill-header">
+            <div class="skill-icon"><i class="ri-html5-line"></i></div>
+            <span class="skill-level">Advanced</span>
+          </div>
+          <h3 class="skill-name">HTML5 & Modern CSS3</h3>
+          <p class="skill-desc">Semantic HTML markup, Flexbox, CSS Grid, Glassmorphism, animations, and responsive layouts.</p>
+          <div class="skill-bar-bg">
+            <div class="skill-bar-fill" data-level="90%"></div>
+          </div>
+        </div>
+
+        <!-- JavaScript -->
+        <div class="skill-card" data-category="web-tech">
+          <div class="skill-header">
+            <div class="skill-icon"><i class="ri-javascript-line"></i></div>
+            <span class="skill-level">Intermediate</span>
+          </div>
+          <h3 class="skill-name">JavaScript (ES6+)</h3>
+          <p class="skill-desc">DOM manipulation, Event loops, Async/Await, Fetch API, and dynamic UI interaction.</p>
+          <div class="skill-bar-bg">
+            <div class="skill-bar-fill" data-level="85%"></div>
+          </div>
+        </div>
+
+        <!-- Python -->
+        <div class="skill-card" data-category="languages">
+          <div class="skill-header">
+            <div class="skill-icon"><i class="ri-python-line"></i></div>
+            <span class="skill-level">Intermediate</span>
+          </div>
+          <h3 class="skill-name">Python</h3>
+          <p class="skill-desc">Data structures, string processing, basic scripting, automation, and problem solving.</p>
+          <div class="skill-bar-bg">
+            <div class="skill-bar-fill" data-level="78%"></div>
+          </div>
+        </div>
+
+        <!-- OOPs -->
+        <div class="skill-card" data-category="core-cs">
+          <div class="skill-header">
+            <div class="skill-icon"><i class="ri-cpu-line"></i></div>
+            <span class="skill-level">Intermediate</span>
+          </div>
+          <h3 class="skill-name">OOP Concepts</h3>
+          <p class="skill-desc">Encapsulation, Inheritance, Polymorphism, Abstraction, and Object-Oriented System Design.</p>
+          <div class="skill-bar-bg">
+            <div class="skill-bar-fill" data-level="88%"></div>
+          </div>
+        </div>
+
+        <!-- Git & GitHub -->
+        <div class="skill-card" data-category="tools">
+          <div class="skill-header">
+            <div class="skill-icon"><i class="ri-git-branch-line"></i></div>
+            <span class="skill-level">Proficient</span>
+          </div>
+          <h3 class="skill-name">Git & GitHub</h3>
+          <p class="skill-desc">Version control workflows, commit histories, branching, pull requests, and repository management.</p>
+          <div class="skill-bar-bg">
+            <div class="skill-bar-fill" data-level="85%"></div>
+          </div>
+        </div>
+
+        <!-- Linux & OS Basics -->
+        <div class="skill-card" data-category="tools">
+          <div class="skill-header">
+            <div class="skill-icon"><i class="ri-terminal-box-line"></i></div>
+            <span class="skill-level">Foundational</span>
+          </div>
+          <h3 class="skill-name">Linux & Operating Systems</h3>
+          <p class="skill-desc">Bash CLI basics, file system permissions, process management, and OS fundamentals.</p>
+          <div class="skill-bar-bg">
+            <div class="skill-bar-fill" data-level="75%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+     PROJECTS SHOWCASE SECTION
+     ========================================================================== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">/03. FEATURED WORK</span>
+        <h2 class="section-title">Projects & Case Studies</h2>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card">
+          <div class="project-img-holder">
+            <div class="project-preview-mockup">
+              <div class="mockup-header">
+                <div class="mockup-dot"></div>
+                <div class="mockup-dot"></div>
+                <div class="mockup-dot"></div>
+              </div>
+              <div class="mockup-content">
+                <i class="ri-database-2-line" style="font-size: 2rem; color: var(--acc);"></i>
+                <div class="mockup-code-line"></div>
+                <div class="mockup-code-line short"></div>
+              </div>
+            </div>
+            <span class="project-tag-badge">Database & Java</span>
+          </div>
+
+          <div class="project-content">
+            <h3 class="project-title">Student Management & DBMS System</h3>
+            <p class="project-desc">
+              A comprehensive record-keeping application that manages student profiles, semester grades, attendance, and course enrollment records backed by MySQL database queries and JDBC connectivity.
+            </p>
+
+            <div class="project-tech">
+              <span class="tech-pill">Java</span>
+              <span class="tech-pill">MySQL</span>
+              <span class="tech-pill">JDBC</span>
+              <span class="tech-pill">SQL Joins</span>
+            </div>
+
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/nandhakumarnc" target="_blank" rel="noopener">
+                <i class="ri-github-line"></i> Repository
+              </a>
+              <a class="project-link" href="#contact">
+                <i class="ri-external-link-line"></i> View Details
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card">
+          <div class="project-img-holder">
+            <div class="project-preview-mockup">
+              <div class="mockup-header">
+                <div class="mockup-dot"></div>
+                <div class="mockup-dot"></div>
+                <div class="mockup-dot"></div>
+              </div>
+              <div class="mockup-content">
+                <i class="ri-node-tree" style="font-size: 2rem; color: var(--acc);"></i>
+                <div class="mockup-code-line"></div>
+                <div class="mockup-code-line short"></div>
+              </div>
+            </div>
+            <span class="project-tag-badge">Web Application</span>
+          </div>
+
+          <div class="project-content">
+            <h3 class="project-title">Sorting & Algorithm Visualizer</h3>
+            <p class="project-desc">
+              An interactive Web visualizer demonstrating step-by-step sorting algorithms (Bubble Sort, Selection Sort, Quick Sort) with custom array size generators and speed controls.
+            </p>
+
+            <div class="project-tech">
+              <span class="tech-pill">JavaScript</span>
+              <span class="tech-pill">HTML5 Canvas</span>
+              <span class="tech-pill">CSS Flexbox</span>
+              <span class="tech-pill">DSA</span>
+            </div>
+
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/nandhakumarnc" target="_blank" rel="noopener">
+                <i class="ri-github-line"></i> Repository
+              </a>
+              <a class="project-link" href="#contact">
+                <i class="ri-external-link-line"></i> View Details
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card">
+          <div class="project-img-holder">
+            <div class="project-preview-mockup">
+              <div class="mockup-header">
+                <div class="mockup-dot"></div>
+                <div class="mockup-dot"></div>
+                <div class="mockup-dot"></div>
+              </div>
+              <div class="mockup-content">
+                <i class="ri-book-open-line" style="font-size: 2rem; color: var(--acc);"></i>
+                <div class="mockup-code-line"></div>
+                <div class="mockup-code-line short"></div>
+              </div>
+            </div>
+            <span class="project-tag-badge">LICET Academic Portal</span>
+          </div>
+
+          <div class="project-content">
+            <h3 class="project-title">LICET IT Student Resource Hub</h3>
+            <p class="project-desc">
+              A student-centric web platform built for 2nd Year IT students to organize semester syllabus, lab code repositories, lecture notes, and internal assessment schedules.
+            </p>
+
+            <div class="project-tech">
+              <span class="tech-pill">HTML5</span>
+              <span class="tech-pill">Vanilla CSS</span>
+              <span class="tech-pill">JavaScript</span>
+              <span class="tech-pill">LocalStorage</span>
+            </div>
+
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/nandhakumarnc" target="_blank" rel="noopener">
+                <i class="ri-github-line"></i> Repository
+              </a>
+              <a class="project-link" href="#contact">
+                <i class="ri-external-link-line"></i> View Details
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+     EDUCATION & TIMELINE SECTION (Integrated with clg img.jpg)
+     ========================================================================== -->
+  <section class="section" id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">/04. JOURNEY</span>
+        <h2 class="section-title">Education & Academic Progression</h2>
+      </div>
+
+      <div class="timeline">
+        <!-- Item 1: LICET with College Image Card -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <!-- College Campus Photo -->
+            <div class="clg-img-card">
+              <img src="clg%20img.jpg" alt="LICET Campus, Chennai" class="clg-img">
+              <span class="clg-badge">LICET Campus · Nungambakkam</span>
+            </div>
+
+            <span class="timeline-date">2023 — 2027 (Currently in 2nd Year)</span>
+            <h3 class="timeline-title">B.Tech in Information Technology</h3>
+            <h4 class="timeline-subtitle">Loyola-ICAM College of Engineering & Technology (LICET), Chennai</h4>
+            <div class="timeline-body">
+              <p>
+                Currently mastering 2nd-year core subjects including Data Structures & Algorithms, Object Oriented Programming with Java, Database Systems (DBMS), Discrete Mathematics, and Web Development principles.
+              </p>
+              <div class="timeline-tags">
+                <span class="tech-pill">2nd Year IT</span>
+                <span class="tech-pill">Chennai</span>
+                <span class="tech-pill">Anna University Affiliated</span>
+                <span class="tech-pill">Technical Seminars</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2: Schooling -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Completed 2023</span>
+            <h3 class="timeline-title">Higher Secondary Education (Class XII)</h3>
+            <h4 class="timeline-subtitle">State Board of School Education</h4>
+            <div class="timeline-body">
+              <p>
+                Specialized in Computer Science, Mathematics, Physics, and Chemistry. Developed early problem-solving skills and learned foundational concepts in programming logic and C++.
+              </p>
+              <div class="timeline-tags">
+                <span class="tech-pill">Computer Science</span>
+                <span class="tech-pill">Mathematics</span>
+                <span class="tech-pill">Academic Distinction</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+     CONTACT SECTION
+     ========================================================================== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">/05. CONNECT</span>
+        <h2 class="section-title">Let's Get In Touch</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3 class="contact-info-title">Looking for internships, project collaborations, or technical discussion?</h3>
+          <p class="contact-info-desc">
+            As a 2nd year IT student at LICET, I'm always open to new learning opportunities, tech projects, coding challenges, and software engineering internships. Feel free to drop a message or reach out on my profiles!
+          </p>
+
+          <div class="contact-card-box">
+            <div>
+              <span class="contact-box-label">EMAIL ADDRESS</span>
+              <a href="mailto:nandhakumar.it@licet.ac.in" class="contact-box-val">nandhakumar.it@licet.ac.in</a>
+            </div>
+            <button class="btn-copy" id="copy-email-btn" data-email="nandhakumar.it@licet.ac.in">
+              <i class="ri-file-copy-line"></i> Copy
+            </button>
+          </div>
+
+          <div class="contact-card-box">
+            <div>
+              <span class="contact-box-label">LOCATION</span>
+              <span class="contact-box-val">Chennai, Tamil Nadu, India</span>
+            </div>
+            <i class="ri-map-pin-2-line" style="color:var(--acc); font-size:1.2rem;"></i>
+          </div>
+
+          <div class="social-links-wrap">
+            <a href="https://www.linkedin.com/in/nandha-kumar-s-0a500737a/" target="_blank" rel="noopener" class="social-btn">
+              <i class="ri-linkedin-box-fill"></i> LinkedIn Profile
+            </a>
+            <a href="https://github.com/nandhakumarnc" target="_blank" rel="noopener" class="social-btn">
+              <i class="ri-github-fill"></i> GitHub Profile
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="portfolio-contact-form">
+            <div class="form-group">
+              <label class="form-label" for="user-name">YOUR NAME</label>
+              <input type="text" id="user-name" class="form-input" placeholder="e.g. Alex Rivera" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="user-email">YOUR EMAIL</label>
+              <input type="email" id="user-email" class="form-input" placeholder="e.g. alex@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="user-subject">SUBJECT</label>
+              <input type="text" id="user-subject" class="form-input" placeholder="e.g. Internship Opportunity / Collaboration" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="user-msg">MESSAGE</label>
+              <textarea id="user-msg" class="form-textarea" placeholder="Hello Nandha, I came across your portfolio..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+              Send Message <i class="ri-send-plane-fill"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating Toast Notification -->
+  <div class="toast-msg" id="toast-msg">
+    <i class="ri-checkbox-circle-fill" style="color:var(--acc); font-size:1.2rem;"></i>
+    <span class="toast-text">Message copied!</span>
+  </div>
+
+  <!-- ==========================================================================
+     FOOTER
+     ========================================================================== -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-text">
+        © 2026 Nandha Kumar S · LICET Department of Information Technology
+      </div>
+      <a href="#home" class="back-to-top">
+        Back to top <i class="ri-arrow-up-line"></i>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="js/main.js"></script>
+</body>
+</html>
